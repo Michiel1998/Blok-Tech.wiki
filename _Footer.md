@@ -1,1 +1,1 @@
-Wiki for Blok Tech | YOUR_NAME | YOUR_CLASS |
+Wiki for Blok Tech | Michiel Schipper | Tech-3-202 |
