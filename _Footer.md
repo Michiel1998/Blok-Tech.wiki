@@ -63,4 +63,5 @@ pe matching app
 
 <img width="321" alt="Screenshot 2022-02-26 at 15 43 03" src="https://user-images.githubusercontent.com/47413780/155847214-579e07db-3b18-4241-a478-56ef36eaf4c1.png">
 
-
+## Web API's
+Een web API is een stuk data wat online te "fetchen" is, oftewel door je programma uit te lezen. Sommige API's staan publiek, die kan iedereen gebruiken en sommige zijn beveiligd, waardoor je eerst door een authorisatie proces moet voordat je bij de data komt. Bijna alle bestaande apps gebruiken API's om hun data te laden. 
