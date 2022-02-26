@@ -48,11 +48,16 @@ Bij deze oefening heb ik geprobeerd verschillende routes te creeren door middel 
 ## Template engine 
 Om componenten te creeeren en data te renderen gaan we gebruik maken van een Template engine. Ik kon kiezen voor Pug of Ejs. Na deze twee bekeken te hebben kies ik voor Pug dit lijkt me veel toegankelijker en simpeler om te gebruiken. 
 
-## Hifi prototy
+## Hifi prototype
+Dit zijn de schermen die ik nu in XD heb gemaakt. Ik weet nog niet precies welke schermen ik wel of niet uit ga werken maar daar kom ik bij de les nog achter. Ik ga beginnen met een zero state van het start scherm en dan een log in scherm. Daarna komt een profiel scherm.
+
 <img width="750" alt="Screenshot 2022-02-26 at 12 29 27" src="https://user-images.githubusercontent.com/47413780/155841484-ec2d016b-722d-4d85-a95a-406c2648e315.png">
 pe matching app 
 
 <img width="764" alt="Screenshot 2022-02-26 at 12 29 50" src="https://user-images.githubusercontent.com/47413780/155841493-01863dd5-ebcd-43ad-b174-22fdc85f6341.png">
 
-<img width="749" alt="Screenshot 2022-02-26 at 12 30 12" src="https://user-images.githubusercontent.com/47413780/155841503-e327b7f6-2d3c-4868-819d-900e40d3b7a1.png">
+<img width="749" alt="Screenshot 2022-02-26 at 12 30 12" src="https://user-images.githubusercontent.com/47413780/155841503-e327b7f6-2d3c-4868-819d-900e40d3b7a1.png"
+
+<img width="315" alt="Screenshot 2022-02-26 at 15 37 28" src="https://user-images.githubusercontent.com/47413780/155847073-9b55a60a-0a77-41b3-8eea-13c701ea3413.png">
+>
 
