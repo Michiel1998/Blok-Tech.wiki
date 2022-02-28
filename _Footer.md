@@ -46,7 +46,7 @@ Dit zou ik zelf ook kunnen gebruiken bij een groot project
 Bij deze oefening heb ik geprobeerd verschillende routes te creeren door middel van een static routes. Dit ging vrij goed alles krijg ik static files nog niet helemaal voor elkaar dit ga ik vragen in de volgende les. 
 
 ## Template engine 
-Om componenten te creeeren en data te renderen gaan we gebruik maken van een Template engine. Ik kon kiezen voor Pug of Ejs. Na deze twee bekeken te hebben kies ik voor Pug dit lijkt me veel toegankelijker en simpeler om te gebruiken. 
+Om componenten te creeeren en data te renderen gaan we gebruik maken van een Template engine. Ik kon kiezen voor Pug of Ejs. Na deze twee bekeken te hebben kies ik voor Pug dit lijkt me veel toegankelijker en simpeler om te gebruiken. Je krijgt hiermee een duidelijke structuur en kan stukken code makkelijk hergebruiken.
 
 ## Hifi prototype
 Dit zijn de schermen die ik nu in XD heb gemaakt. Ik weet nog niet precies welke schermen ik wel of niet uit ga werken maar daar kom ik bij de les nog achter. Ik ga beginnen met een zero state van het start scherm en dan een log in scherm. Daarna komt een profiel scherm.
