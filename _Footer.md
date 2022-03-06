@@ -65,3 +65,9 @@ pe matching app
 
 ## Web API's
 Een web API is een stuk data wat online te "fetchen" is, oftewel door je programma uit te lezen. Sommige API's staan publiek, die kan iedereen gebruiken en sommige zijn beveiligd, waardoor je eerst door een authorisatie proces moet voordat je bij de data komt. Bijna alle bestaande apps gebruiken API's om hun data te laden. 
+
+# Week 3
+
+## Build tools 
+
+## linters & formatters
