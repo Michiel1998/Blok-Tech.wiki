@@ -72,3 +72,6 @@ Een web API is een stuk data wat online te "fetchen" is, oftewel door je program
 
 ## linters & formatters
 Ik heb gebruik gemaakt van es lint in mijn visual studio. Dit helpt bij erg bij het formatten van mijn code en het allemaal makkelijk netjes te maken. 
+
+## progress 
+Ik had voor mijn registeer eerst gebruik gemaakt van js om te het aantal tekens te controleren. Maar in de les begreep ik dat dit ook gewoon in html kon. Daarom heb ik dat verandert. https://www.w3schools.com/tags/att_input_pattern.asp
