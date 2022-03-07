@@ -71,3 +71,4 @@ Een web API is een stuk data wat online te "fetchen" is, oftewel door je program
 ## Build tools 
 
 ## linters & formatters
+Ik heb gebruik gemaakt van es lint in mijn visual studio. Dit helpt bij erg bij het formatten van mijn code en het allemaal makkelijk netjes te maken. 
