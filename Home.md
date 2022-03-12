@@ -233,6 +233,9 @@ Stel je een ober in een restaurant voor. Je zit aan tafel met een menukaart klaa
 Je hebt een verbinding nodig om je bestelling door te geven aan de keuken en vervolgens het eten terug te ontvangen op je tafel. Dit kan niet de kok zijn, want die is aan het koken. Je hebt iets nodig om de klant die eten bestelt en de kok die het bereidt, met elkaar te verbinden. Hier komt de ober – of in dit geval de API – in beeld.
 De ober neemt je bestelling op, brengt die naar de keuken en vertelt de keuken wat ze moeten doen. Vervolgens brengt hij het antwoord, in dit geval het eten, terug naar jou. En als de API goed is ontworpen, zal je bestelling niet tegenvallen! Zelf
 
+Web API's
+Een web API is een stuk data wat online te "fetchen" is, oftewel door je programma uit te lezen. Sommige API's staan publiek, die kan iedereen gebruiken en sommige zijn beveiligd, waardoor je eerst door een authorisatie proces moet voordat je bij de data komt. Bijna alle bestaande apps gebruiken API's om hun data te laden.
+
 Wat wil ik zelf doen aan progressive enhancement? 
 Zelf wil ik het registreren progressive enhancen. Dit ga ik doe doen te checken of de gebruiken wel een @ gebruikt in het email adres of het wachtwoord wel sterk genoeg is. Ik wil ook graag een knop die de login en registreren omwisselt. Als js wordt uit gezet komen ze gewoon onder elkaar te staan door middel van html en css. 
 
