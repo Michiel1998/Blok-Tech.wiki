@@ -1,7 +1,7 @@
 ## Concept
 * [Ideas & Concept](https://github.com/Michiel1998/Blok-Tech/wiki#ideas-en-concept)
 * [Job Stories](https://github.com/Michiel1998/Blok-Tech/wiki#job-stories)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
+* [Requirements](https://github.com/Michiel1998/Blok-Tech/wiki#requirements)
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
