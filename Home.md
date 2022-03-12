@@ -48,10 +48,11 @@ De interface van mijn applicatie moet erg toegankelijk zijn en makkelijk te bedi
 ## Hifi prototype
 Dit zijn de schermen die ik nu in XD heb gemaakt. Ik weet nog niet precies welke schermen ik wel of niet uit ga werken maar daar kom ik bij de les nog achter. Ik ga beginnen met een zero state van het start scherm en dan een log in scherm. Daarna komt een profiel scherm.
 
-Screenshot 2022-02-26 at 12 29 27 pe matching app Screenshot 2022-02-26 at 12 29 50
-<img width="749" alt="Screenshot 2022-02-26 at 12 30 12" src="https://user-images.githubusercontent.com/47413780/155841503-e327b7f6-2d3c-4868-819d-900e40d3b7a1.png"
+<img width="1225" alt="Screenshot 2022-03-12 at 18 08 12" src="https://user-images.githubusercontent.com/47413780/158027629-c0c0e3d6-0a8f-41c3-899a-f594045a17d0.png">
 
-Screenshot 2022-02-26 at 15 37 28 > Screenshot 2022-02-26 at 15 43 03
+<img width="1219" alt="Screenshot 2022-03-12 at 18 08 31" src="https://user-images.githubusercontent.com/47413780/158027641-06e7a7b8-70f6-4b60-a6b6-92815a1c3398.png">
+
+<img width="817" alt="Screenshot 2022-03-12 at 18 08 48" src="https://user-images.githubusercontent.com/47413780/158027651-449c663b-e1cc-47d9-bf1b-ee428f1c55a9.png">
 
 
 
