@@ -5,12 +5,15 @@ Om er achter te komen wat voor een matching website ik wil gaan maken heb ik geb
 
 
 ## Job stories: 
+Job stories geven je een idee wat je precies moet gaan bereiken met de applicatie, hierdoor weet je straks goed waar je rekening mee moet houden. 
 Hier zijn mijn 5 Job Stories:
 * Wanneer ik op zoek ga naar een nieuwe huisgenoot wil ik dat ik een goed en duidelijk beeld van die persoon krijg zodat ik zeker weet dat ik met iemand samen ga wonen die bij mij past.
 * Wanneer ik de app zoek mijn huis(genoot) gebruik wil ik overzichtelijk en makkelijjk verschillende persoon/huizen goedkeuren of afwijzen zodat ik snel erg op bezoek kan komen of iemand bij mij en dat het vaak ook goed klikt.
 * Wanneer ik nieuw huis zoek om in te wonen wil ik weten hoe het huis er uit ziet en wat voor een mensen er wonen zodat ik een goed beeld krijg van de situatie en kan beslissen of ik hier een aanvraag wil doen.
 * Wanneer ik niet precies weet wat ik zoek wil ik dat de app mij suggesties geeft zodat ik zodat het vinden van de juiste persoon(huis) makkelijker wordt. 
 * Wanneer ik weet met wat voor mensen ik samen wil wonen wil ik dat ik op dat soort mensen kan filteren in de app zodat ik niet onnoddig mensen te zien krijg die niet goed bij mij passen. 
+
+https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9
 
 ## License 
 We moesten vandaag gaan besluiten wat voor een license wij graag willen toepassen op onze concepten en code.Ik kies momenteel voor MIT omdat deze het meest toegankelijk is en ik mijn code graag wil delen met anderen. Als het een serieus conept wordt kies ik voor Proprietary. Omdat 
@@ -36,10 +39,10 @@ Functies die aanwezig moeten zijn:
 ## Community files
 Dit zou ik zelf ook kunnen gebruiken bij een groot project
 
-Readme
-license
-change log
-Commit example
+* Readme
+* license
+* change log
+* Commit example
 
 
 ## Interface:
@@ -54,19 +57,21 @@ Dit zijn de schermen die ik nu in XD heb gemaakt. Ik weet nog niet precies welke
 
 <img width="817" alt="Screenshot 2022-03-12 at 18 08 48" src="https://user-images.githubusercontent.com/47413780/158027651-449c663b-e1cc-47d9-bf1b-ee428f1c55a9.png">
 
-
+Adobe XD
 
 ## Version control 
 Version control neemt alle verandering die aan de bestand gebeuren om zodat je later deze nog terug kan zien en veranderen als dat moet. Als je in een team werkt zorgt version control ervoor dat iedereen aan de laatste versie werkt. 
 Voordelen van version control
 Version control helpt bij het samenwerken van verschillende repos als je in een team werkt. Hij slaat de verschillende bestanden apart van elkaar op . Version control kan ook nog terug naar de vorige commit . 
 ￼
+https://www.atlassian.com/git/tutorials/what-is-version-control
 
 
 
 
 ## Text Editor:
-Ik gebruikt visual studio code. Hiervoor heb ik wel eens gebruik gemaakt van Nova en Atom omdat nova heel fijn met apple werkt. Maar omdat in de lessen vs code werd aangeraden ben ik hierop over gestapt en dat lijkt eigenlijk heel goed te werken. Het is erg  gebruikersvriendelijk en eenvoudig te begrijpen en dit heb ik niet altijd met alle code en text editors. Zelf gebruik ik een andere kleurthema dan het standaardthema. Ik gebruik het donker thema. Dit vind ik fijner dan het lichte thema, omdat je langer naar een donker thema kan kijken dan naar een licht thema, omdat je dan minder fel licht ziet.  Ook bespaard een donker scherm batterij 
+Ik gebruikt visual studio code. Hiervoor heb ik wel eens gebruik gemaakt van Nova en Atom omdat nova heel fijn met apple werkt. Maar omdat in de lessen vs code werd aangeraden ben ik hierop over gestapt en dat lijkt eigenlijk heel goed te werken. Het is erg  gebruikersvriendelijk en eenvoudig te begrijpen en dit heb ik niet altijd met alle code en text editors. Zelf gebruik ik een andere kleurthema dan het standaardthema. Ik gebruik het donker thema. Dit vind ik fijner dan het lichte thema, omdat je langer naar een donker thema kan kijken dan naar een licht thema, omdat je dan minder fel licht ziet.  Ook bespaard een donker scherm batterij. Zo ziet mijn VS code eruit.
+<img width="629" alt="Screenshot 2022-03-12 at 20 33 15" src="https://user-images.githubusercontent.com/47413780/158032341-85f1d635-9814-4123-b23e-d9eed02ce5d2.png">
 
 
 
@@ -106,7 +111,7 @@ Res. Render geeft template mee
 
 Als strategie zou ik zeggen dat ik veel tab moet gaan gebruiken hiermee kan je de vorige commands gebruiken en wordt hij automatisch ingevuld. Dit kan erg veel tijd besparen. Dit werkt ook met folders, als je de eerste letter(s) typt van een folder en dan tabt vult hij hem automatisch in. 
 
-
+https://www.techrepublic.com/article/16-terminal-commands-every-user-should-know/
 
 
 ## Coding standards: 
@@ -120,7 +125,7 @@ Als strategie zou ik zeggen dat ik veel tab moet gaan gebruiken hiermee kan je d
 - Zorgt op den duur dat je sneller werkt
 
 
-## Standaarden: 
+### Standaarden: 
 - Schrijft je coder zover het kan zo kort mogelijk 
 - Gebruik tabs! 
 - Gebruik duidelijke namen
@@ -129,6 +134,7 @@ Als strategie zou ik zeggen dat ik veel tab moet gaan gebruiken hiermee kan je d
 - Probeer lange lijnen code te vermijden maar schrijf in blokken. 
 - Laat comments achter op verschillende elementen van je code 
 
+https://www.browserstack.com/guide/coding-standards-best-practices#:~:text=Practices%20To%20Follow-,What%20are%20Coding%20Standards%3F,sophisticated%20and%20highly%20functional%20code.
 
 
 ## Linters:
@@ -179,11 +185,10 @@ https://expressjs.com/en/starter/basic-routing.html
 ## Templating Engine 
 Ik weet zelf nog niks af van templating engines en daarom ga ik naar drie verschillende engine kijken om erachter te komen waar ik mee ga werken. 
 
-## Wat zijn templating engines: 
+### Wat zijn templating engines: 
 Template-engines worden gebruikt wanneer je snel webapplicaties wilt bouwen die zijn opgesplitst in verschillende componenten. Sjablonen maken een snelle weergave mogelijk van de server-side gegevens die aan de applicatie moeten worden doorgegeven.
 
 Je wilt bijvoorbeeld componenten hebben zoals body, navigatie, footer, dashboard, enz.
-
 
 EJS
 
@@ -245,6 +250,8 @@ Wat is progressive enhancement?
 
 Progressive enhancement zorgt ervoor de totaal ervaring van de gebruiker wordt verbetert, de gebruiker krijgt feedback of het wat simpeler gemaakt. Je moet het niet zien als het opbouwen van een auto waarbij je eerst alleen willen heb dan een stuur dan een chassis en dan de hele auto maar meer als het beginnen bij lopen dan een step dan een scooter en dan een motor. Aan het begin kom je er wel maar minder snel een makkelijk. Een progressive enhancement zou ook moeten werken als de javascript is uitgezet. Bij veel websites is hier geen rekening mee gehouden, als je javascript dan niet meer werkt valt je hele website uit elkaar. Hier moet absoluut rekening mee worden gehouden. 
 
+https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+
 Waarom progressive enhancement toevoegen?
 Wanneer je progressive enhancement toevoegt aan je website word je website veel gebruikersvriendelijker, omdat iedereen de content van je website kan zien en je website is makkelijker of beter te gebruiken. 
 
@@ -261,7 +268,9 @@ Wanneer je als gebruiker gaat registeren, voer je alles clientside in, dan wordt
 Wat zijn apis en hoe verbeteren ze de ervaring van de gebruiker?
 Stel je een ober in een restaurant voor. Je zit aan tafel met een menukaart klaar om te bestellen en de keuken is de leverancier die jouw bestelling maakt.
 Je hebt een verbinding nodig om je bestelling door te geven aan de keuken en vervolgens het eten terug te ontvangen op je tafel. Dit kan niet de kok zijn, want die is aan het koken. Je hebt iets nodig om de klant die eten bestelt en de kok die het bereidt, met elkaar te verbinden. Hier komt de ober – of in dit geval de API – in beeld.
-De ober neemt je bestelling op, brengt die naar de keuken en vertelt de keuken wat ze moeten doen. Vervolgens brengt hij het antwoord, in dit geval het eten, terug naar jou. En als de API goed is ontworpen, zal je bestelling niet tegenvallen! Zelf
+De ober neemt je bestelling op, brengt die naar de keuken en vertelt de keuken wat ze moeten doen. Vervolgens brengt hij het antwoord, in dit geval het eten, terug naar jou. En als de API goed is ontworpen, zal je bestelling niet tegenvallen! 
+
+https://www.youtube.com/watch?v=s7wmiS2mSXY&ab_channel=MuleSoftVideos
 
 Web API's
 Een web API is een stuk data wat online te "fetchen" is, oftewel door je programma uit te lezen. Sommige API's staan publiek, die kan iedereen gebruiken en sommige zijn beveiligd, waardoor je eerst door een authorisatie proces moet voordat je bij de data komt. Bijna alle bestaande apps gebruiken API's om hun data te laden.
