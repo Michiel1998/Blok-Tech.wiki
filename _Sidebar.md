@@ -16,7 +16,7 @@
 * [Templating engine](https://github.com/Michiel1998/Blok-Tech/wiki#templating-engine)
 * [Database structure](https://github.com/Michiel1998/Blok-Tech/wiki#database-structure)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
+* [JavaScript concepts](https://github.com/Michiel1998/Blok-Tech/wiki#javascript-concepts)
 * [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
 
 ## Meta 
