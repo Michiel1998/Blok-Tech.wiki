@@ -297,6 +297,20 @@ Ziet er goed uit hoor Michiel, aantal aandachtspuntjes:
 
 
 ## Progress 
-Ik ben begonnen met het vormen van een concept, hier had ik veel verschillende ideeën over maar uiteindelijk ben ik voor de huisgenoot zoek app gegaan. 
+Ik ben begonnen met het vormen van een concept, hier had ik veel verschillende ideeën over maar uiteindelijk ben ik voor de huisgenoot zoek app gegaan. Ik kwam op dit idee na brainstorm sessies en het maken van woordwebben. Ik heb gekeken waar mijn interesses lagen en waar mensen op gematched zouden kunnen worden. Toen ik thuis kwam bij mijn vrienden ging het over het zoeken van een nieuwe huisgenoot en dat dat zo lastig is. Zo is mijn idee ontstaan. 
+
+Toen ik mijn idee had kon ik gaan nadenken over het vormgeven van het idee. Wat wil ik graag uitwerken en wat hoef ik nog niet niet uit te werken. Ik wilde graag dat een gebruiker kon registreren en vervolgens profielen kon liken en disliken. Vervolgens kon de gebruiker de gelikte profielen weer terug zien. 
+
+Nu ik wist wat er nodig was ben ik de vormgeving en verschillende scherm gaan schetsen. Nadat ik dit gedaan had ben ik de scherm gaan uitwerken in Adobe XD. Ik heb meer schermen uitgwerkt dan ik ga programmeren maar dit heb ik gedaan omdat ik dan misschien halverwege nog kan swicthchen van welke schermen ik kan gaan uitwerken. 
+
+Toen ik de schermen had uit uitgewerkt kon ik beginnen aan het opbouwen van de html en css. Ik heb eerste een zero state gemaakt waar de app even kan laden en de gebruiker niet naar een zwart scherm ofzo aan het kijken is. Daarna heb ik een registreren scherm gemaakt waarbij de gebruiker een account kan aanmaken door middel van een form. De volgende pagina krijgt de gebruiker profielen te zien die hij/zij kan liken of disliken, die werkte nog niet zonder js natuurlijk. De html en css was vrij snel gedaan. 
+
+Ik was iets te snel begonnen want ik kreeg vandaag te horen dat we met templating engines gaan werken. Deze moet ik nog even in mijn html en css toevoegen. Na onderzoek gedaan te hebben heb ik gekozen voor EJS.  
+
+Met wat oefening met routing kreeg ik het 1 en ander voor elkaar. Alleen static files werkten nog niet helemaal. 
+
+We zijn voor Backend bezig geweest met het opslaan van data en terug geven aan de gebruiker. Zonder database nog. Dit was vooral om te oefenen en dit was al knap lastig. Hierna is de volgende stap dit te doen met een database. Het heeft me best wat tijd gekost maar het is gelukt om de gebruiker een form in te laten vullen en dit op te slaan in de database. Nu is mijn volgende oefening tinder swipe cards te maken zodat de gebruiker profielen kan liken en disliken. Dit is nog erg lastig en krijg ik nog niet voor elkaar. Ik hoop dat ik hier morgen verder mee kom. 
+
+Met mijn progressive enhancement ga ik volgende week verder omdat backend en frontend eerder ingeleverd moeten worden. Voor mijn Progressive enhancement ga ik mijn registreer formulier verbeteren voor de gebruiker. Ik denk dat ik gebruik ga maken van een locatie api waarbij de gebruiker zijn/haar provincie in Nederland in kan vullen. 
 
 Ik heb onderzoek gedaan naar routes and serving 
