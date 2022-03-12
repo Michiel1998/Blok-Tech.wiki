@@ -12,7 +12,7 @@
 * [Coding standards](https://github.com/Michiel1998/Blok-Tech/wiki#coding-standards)
 * [Linters & Formatters](https://github.com/Michiel1998/Blok-Tech/wiki#linters)
 * [Deployment](https://github.com/Michiel1998/Blok-Tech/wiki#deployment)
-* [Progressive-Enhancement] (https://github.com/Michiel1998/Blok-Tech/wiki#progressive-enhancement)
+* [Progressive-Enhancement](https://github.com/Michiel1998/Blok-Tech/wiki#progressive-enhancement)
 ## Server-side
 * [Templating engine](https://github.com/Michiel1998/Blok-Tech/wiki#templating-engine)
 * [Database structure](https://github.com/Michiel1998/Blok-Tech/wiki#database-structure)
