@@ -157,6 +157,8 @@ https://prettier.io/
 ## Deployment: 
 Software-deployment omvat alle stappen, processen en activiteiten die nodig zijn om een ​​softwaresysteem of update beschikbaar te maken voor de gebruikers. Tegenwoordig implementeren de meeste IT-organisaties en softwareontwikkelaars software-updates, patches en nieuwe applicaties met een combinatie van handmatige en geautomatiseerde processen. Enkele van de meest voorkomende activiteiten van software-implementatie zijn het vrijgeven, installeren, testen, implementeren en bewaken van de prestaties van software.
 
+https://www.sumologic.com/glossary/software-deployment/
+
 ## Serve
 Bij deze oefening heb ik geprobeerd verschillende routes te creeren door middel van een static routes. Dit ging vrij goed alles krijg ik static files nog niet helemaal voor elkaar dit ga ik vragen in de volgende les. Dit zijn de verschillende soorten routing die ik gevonden heb. 
 // GET method route
