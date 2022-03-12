@@ -13,7 +13,7 @@
 * [Linters & Formatters](https://github.com/Michiel1998/Blok-Tech/wiki#linters)
 * [Deployment](https://github.com/Michiel1998/Blok-Tech/wiki#deployment)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
+* [Templating engine](https://github.com/Michiel1998/Blok-Tech/wiki#templating-engine)
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
