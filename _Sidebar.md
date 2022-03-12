@@ -9,7 +9,7 @@
 * [Version Control](https://github.com/Michiel1998/Blok-Tech/wiki#version-control)
 * [Text Editor](https://github.com/Michiel1998/Blok-Tech/wiki#text-editor)
 * [Command Line](https://github.com/Michiel1998/Blok-Tech/wiki#command-line)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
+* [Coding standards](https://github.com/Michiel1998/Blok-Tech/wiki#coding-standards)
 * [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
 ## Server-side
