@@ -151,8 +151,30 @@ https://prettier.io/
 ## Deployment: 
 Software-deployment omvat alle stappen, processen en activiteiten die nodig zijn om een ​​softwaresysteem of update beschikbaar te maken voor de gebruikers. Tegenwoordig implementeren de meeste IT-organisaties en softwareontwikkelaars software-updates, patches en nieuwe applicaties met een combinatie van handmatige en geautomatiseerde processen. Enkele van de meest voorkomende activiteiten van software-implementatie zijn het vrijgeven, installeren, testen, implementeren en bewaken van de prestaties van software.
 
+## Serve
+Bij deze oefening heb ik geprobeerd verschillende routes te creeren door middel van een static routes. Dit ging vrij goed alles krijg ik static files nog niet helemaal voor elkaar dit ga ik vragen in de volgende les. Dit zijn de verschillende soorten routing die ik gevonden heb. 
+// GET method route
+app.get('/', (req, res) => {
+  res.send('GET request to the homepage')
+})
 
+// POST method route
+app.post('/', (req, res) => {
+  res.send('POST request to the homepage')
+})
 
+app.all('/secret', (req, res, next) => {
+  console.log('Accessing the secret section ...')
+  next() // pass control to the next handler
+})
+
+app.get('/', (req, res) => {
+  res.send('root')
+})
+
+app.use(express.static('public'))
+
+https://expressjs.com/en/starter/basic-routing.html
 
 ## Templating Engine 
 Ik weet zelf nog niks af van templating engines en daarom ga ik naar drie verschillende engine kijken om erachter te komen waar ik mee ga werken. 
