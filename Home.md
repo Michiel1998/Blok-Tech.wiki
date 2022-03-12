@@ -79,35 +79,35 @@ Ik gebruikt visual studio code. Hiervoor heb ik wel eens gebruik gemaakt van Nov
 ## Command line:
 Ik kreeg de opdracht mee naar huis om onderzoek te doen over de git version control en te onderzoeken welke strategie het beste werkt bij de command line. 
 
-NPM init = maak json bestand aan
-NPM install = installeer npm 
-NPM = installeer json packes 
-NPM install  eg camelcase = installeer een bepaalde package 
-NPM start = kan alleen met een start script in je json, deze gaat hij dan uitvoeren 
+* NPM init = maak json bestand aan
+* NPM install = installeer npm 
+* NPM = installeer json packes 
+* NPM install  eg camelcase = installeer een bepaalde package 
+* NPM start = kan alleen met een start script in je json, deze gaat hij dan uitvoeren 
 
-git help everyday→ overzicht git commands die je nodig hebt.
-git branch -m <nieuwe-branch-naam> → huidige branch een andere naam.
+* git help everyday→ overzicht git commands die je nodig hebt.
+* git branch -m <nieuwe-branch-naam> → huidige branch een andere naam.
 
-Cd  = naar een andere folder
-Ls = lijst wat er in de folder zit 
-Ls -a = laat ook verborgen bestanden zien 
-../ = folder omhoog 
-../../../ = 3 folders omhoog
-Pwd = laat zien waar je nu bent 
+* Cd  = naar een andere folder
+* Ls = lijst wat er in de folder zit 
+* Ls -a = laat ook verborgen bestanden zien 
+* ../ = folder omhoog 
+* ../../../ = 3 folders omhoog
+* Pwd = laat zien waar je nu bent 
 
-Git clone url haal repo van git af 
-Git add . alles toevoegen
-Git commit -m “message”
-Git push pushen
-Git pull af halen 
+* Git clone url haal repo van git af 
+* Git add . alles toevoegen
+* Git commit -m “message”
+* Git push pushen
+* Git pull af halen 
 
 Js
-App.get routing
-App.listin start server 
-App.use 404 static folder
-Req.params  variabele in url 
-Res.sent bijvoorbeeld met string of html 
-Res. Render geeft template mee 
+* App.get routing
+* App.listin start server 
+* App.use 404 static folder
+* Req.params  variabele in url 
+* Res.sent bijvoorbeeld met string of html 
+* Res. Render geeft template mee 
 
 Als strategie zou ik zeggen dat ik veel tab moet gaan gebruiken hiermee kan je de vorige commands gebruiken en wordt hij automatisch ingevuld. Dit kan erg veel tijd besparen. Dit werkt ook met folders, als je de eerste letter(s) typt van een folder en dan tabt vult hij hem automatisch in. 
 
