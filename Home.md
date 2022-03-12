@@ -1,9 +1,250 @@
-👋
+## Ideas en concept: 
+Om er achter te komen wat voor een matching website ik wil gaan maken heb ik gebruik gemaakt van een woordweb. Daarbij heb ik geprobeerd zo veel mogelijk verschillende soorten manieren te bedenken van het koppelen van mensen. Tevens heb ik geprobeert andere manieren van samen brengen te bedenken. Zoals bij mens en dier of bij ouderen en dergelijken. In eerste instantie kwam ik met het idee om mensen te koppelen op basis van een vragenlijst. Echter vond ik dit na de les te simpel en wilde ik graag iets anders bedenken. Daarom heb ik bedacht om een huis genoot zoek app te maken. In Amsterdam/Leiden/Delft wonen er erg veel studenten en zijn studenten vaak op zoek naar een huis genoot of een huis. Het is dan erg belangrijk dat je goed bij elkaar past. Daarom wil ik een app maken waarin mensen een profiel kunnen maken en opzoek kunnen gaan naar een huis met huisgenoten en mensen kunnen een profiel maken van hun hun huis en daarmee anderen kunnen vinden. 
 
-This is an example wiki for blok tech. This is **not a template** but more of a blueprint. It will get you up and running quickly with the minimum requirements for your documentation but don't take it _as is_. Add more topics and pages once you get going.
 
-We highly recommend you [clone this wiki](https://docs.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages#adding-or-editing-wiki-pages-locally) to your local machine with and write markdown with the comfort of your code editor instead of editing straight in the browser.
 
-You can edit the `_Sidebar.md_` file to create a custom table of contents. You can update your personal information in the `_Footer.md_`.
 
-> Make sure you also edit the paths to the corrent page in your _Sidebar component
+## Job stories: 
+Hier zijn mijn 5 Job Stories:
+* Wanneer ik op zoek ga naar een nieuwe huisgenoot wil ik dat ik een goed en duidelijk beeld van die persoon krijg zodat ik zeker weet dat ik met iemand samen ga wonen die bij mij past.
+* Wanneer ik de app zoek mijn huis(genoot) gebruik wil ik overzichtelijk en makkelijjk verschillende persoon/huizen goedkeuren of afwijzen zodat ik snel erg op bezoek kan komen of iemand bij mij en dat het vaak ook goed klikt.
+* Wanneer ik nieuw huis zoek om in te wonen wil ik weten hoe het huis er uit ziet en wat voor een mensen er wonen zodat ik een goed beeld krijg van de situatie en kan beslissen of ik hier een aanvraag wil doen.
+* Wanneer ik niet precies weet wat ik zoek wil ik dat de app mij suggesties geeft zodat ik zodat het vinden van de juiste persoon(huis) makkelijker wordt. 
+* Wanneer ik weet met wat voor mensen ik samen wil wonen wil ik dat ik op dat soort mensen kan filteren in de app zodat ik niet onnoddig mensen te zien krijg die niet goed bij mij passen. 
+
+
+
+
+
+## Requirements: 
+Ik weet niet of al deze functies ook goed te maken zijn in de tijd die wij hebben maar het zou leuk zijn als een deel er in ieder geval van kan lukken. 
+Functies die aanwezig moeten zijn:
+* Aanmaken van profiel persoon
+* Aanmaken van profiel huis
+* Liken of disliken persoon
+* Liken of disliken huis 
+* filteren op soorten personen
+* filteren op soorten huizen 
+* chat om in contact te komen met elkaar 
+* inloggen 
+* uitleg van de app 
+* gelikte profiels bekijken 
+* match pagina 
+
+
+
+
+## Interface:
+De interface van mijn applicatie moet erg toegankelijk zijn en makkelijk te bedienen. Onderaan de app zal een navigatie balk zitten waar de gebruiken makkelijk tussen de verschillende pagina’s kan navigeren. Deze knoppen worden ieder verduidelijkt met een icoontje . De app start bij een zero state met een leuke afbeelding en een volgende knop. Hierdoor heeft de app even de tijd om te laden en is de gebruiker niet naar een zwart scherm aan het kijken . Vervolgens kan de gebruiker registeren of een inloggen als hij/zij al een account heeft. De gebruiker verteld wat over zichzelf en kan vervolgens meteen beginnen met het swipen van nieuwe huisgenoten. Daarna kan de gebruiker zien wie hij/zij allemaal leuk vond en deze eventueel een berichtje sturen om een keer af te spreken. 
+
+
+
+
+## Version control 
+Version control neemt alle verandering die aan de bestand gebeuren om zodat je later deze nog terug kan zien en veranderen als dat moet. Als je in een team werkt zorgt version control ervoor dat iedereen aan de laatste versie werkt. 
+Voordelen van version control
+Version control helpt bij het samenwerken van verschillende repos als je in een team werkt. Hij slaat de verschillende bestanden apart van elkaar op . Version control kan ook nog terug naar de vorige commit . 
+￼
+
+
+
+
+## Text Editor:
+Ik gebruikt visual studio code. Hiervoor heb ik wel eens gebruik gemaakt van Nova en Atom omdat nova heel fijn met apple werkt. Maar omdat in de lessen vs code werd aangeraden ben ik hierop over gestapt en dat lijkt eigenlijk heel goed te werken. Het is erg  gebruikersvriendelijk en eenvoudig te begrijpen en dit heb ik niet altijd met alle code en text editors. Zelf gebruik ik een andere kleurthema dan het standaardthema. Ik gebruik het donker thema. Dit vind ik fijner dan het lichte thema, omdat je langer naar een donker thema kan kijken dan naar een licht thema, omdat je dan minder fel licht ziet.  Ook bespaard een donker scherm batterij 
+
+
+
+
+## Command line:
+Ik kreeg de opdracht mee naar huis om onderzoek te doen over de git version control en te onderzoeken welke strategie het beste werkt bij de command line. 
+
+NPM init = maak json bestand aan
+NPM install = installeer npm 
+NPM = installeer json packes 
+NPM install  eg camelcase = installeer een bepaalde package 
+NPM start = kan alleen met een start script in je json, deze gaat hij dan uitvoeren 
+
+git help everyday→ overzicht git commands die je nodig hebt.
+git branch -m <nieuwe-branch-naam> → huidige branch een andere naam.
+
+Cd  = naar een andere folder
+Ls = lijst wat er in de folder zit 
+Ls -a = laat ook verborgen bestanden zien 
+../ = folder omhoog 
+../../../ = 3 folders omhoog
+Pwd = laat zien waar je nu bent 
+
+Git clone url haal repo van git af 
+Git add . alles toevoegen
+Git commit -m “message”
+Git push pushen
+Git pull af halen 
+
+Js
+App.get routing
+App.listin start server 
+App.use 404 static folder
+Req.params  variabele in url 
+Res.sent bijvoorbeeld met string of html 
+Res. Render geeft template mee 
+
+Als strategie zou ik zeggen dat ik veel tab moet gaan gebruiken hiermee kan je de vorige commands gebruiken en wordt hij automatisch ingevuld. Dit kan erg veel tijd besparen. Dit werkt ook met folders, als je de eerste letter(s) typt van een folder en dan tabt vult hij hem automatisch in. 
+
+
+
+
+## Coding standards: 
+- Voordelen van coding standards: 
+- Je code is voor iedereen makkelijker te begrijpen 
+- Makkelijker te hergebruiken 
+- Makkelijker fouten te vinden 
+- Maakt je code simpeler
+- Maakt je code leesbaarder 
+- Maakt je code makkelijker te onderhouden 
+- Zorgt op den duur dat je sneller werkt
+
+
+## Standaarden: 
+- Schrijft je coder zover het kan zo kort mogelijk 
+- Gebruik tabs! 
+- Gebruik duidelijke namen
+- Camel case 
+- Gebruik DRY( do not repeat yourself)
+- Probeer lange lijnen code te vermijden maar schrijf in blokken. 
+- Laat comments achter op verschillende elementen van je code 
+
+
+
+## Linters:
+Linters is een tool die je code analyseert en vervolgens kijkt naar bugs, styling errors, programmeer error en constructie fouten. 
+Er zijn erg veel verschillende soorten linters, vroeger deden linters eigenlijk niet super veel maar tegenwoordig is een leven zonder linter veel ingewikkelder. Linters helpen je enorm bij het schrijven van code.
+Zelf gebruik ik Lint, deze linter helpt mij om programmeerfouten, bugs, stilistische fouten en verdachte constructies te markeren.
+Onder zoek 
+Ik heb nog gekeken naar andere Linters maar  vond er niet veel die anders of beter werkten dan Lint. Deze hieronder had ik wel nog gevonden en zag er wel interessant uit. 
+Mega Linter MegaLinter is an 100% Open-Source tool for CI/CD workflows that analyzes consistency and quality of 49 languages, 22 formats, 20 tooling formats , excessive copy-pastes and spelling mistakes in your repository sources, generates various reports, and can even apply formatting and auto-fixes, to ensure all your projects sources are clean, whatever IDE/toolbox are used by their developers. https://megalinter.github.io/latest/
+
+
+
+## Formatters: 
+Het is niet nodig om de code te formatteren om de code te laten werken. Zolang er geen fouten in staan, maakt het de computer niet uit hoe de code eruitziet. De formatter is belangrijk voor mensen omdat ze de code moeten lezen en aanpassen. Hiervoor zijn formatters handig om de code leesbaarder te maken. Zelfs als de inhoud van het artikel goed is, lezen mensen niet snel een artikel zonder alinea's. Daarom bestaan er formatters om je dus code leesbaarder te maken. Opmaakcode omvat: inspringen, spaties, hoofdletters, algemene namen, de stijl en spelling van functies en variabelen, en het gebruik en de stijl van opmerkingen. Iedereen heeft meestal zijn eigen voorkeuren voor het toepassen van deze verschillende onderdelen. Je kunt ook plug-ins gebruiken om je code op te maken. Een plugin die hier veel voor gebruikt wordt en veel verschillende talen ondersteunt is Prettier.
+Zelf heb ik dit nog niet en ben ik wel benieuwd naar. Ik ga dit installeren en vervolgens kijken hoe mijn coder eruit ziet. 
+https://prettier.io/
+
+
+
+## Deployment: 
+Software-deployment omvat alle stappen, processen en activiteiten die nodig zijn om een ​​softwaresysteem of update beschikbaar te maken voor de gebruikers. Tegenwoordig implementeren de meeste IT-organisaties en softwareontwikkelaars software-updates, patches en nieuwe applicaties met een combinatie van handmatige en geautomatiseerde processen. Enkele van de meest voorkomende activiteiten van software-implementatie zijn het vrijgeven, installeren, testen, implementeren en bewaken van de prestaties van software.
+
+
+
+
+## Templating Engine 
+Ik weet zelf nog niks af van templating engines en daarom ga ik naar drie verschillende engine kijken om erachter te komen waar ik mee ga werken. 
+
+## Wat zijn templating engines: 
+Template-engines worden gebruikt wanneer je snel webapplicaties wilt bouwen die zijn opgesplitst in verschillende componenten. Sjablonen maken een snelle weergave mogelijk van de server-side gegevens die aan de applicatie moeten worden doorgegeven.
+
+Je wilt bijvoorbeeld componenten hebben zoals body, navigatie, footer, dashboard, enz.
+
+
+EJS
+
+Pro’s:
+* Wanneer je al veel met JavaScript kan je meteen beginnen met het gebruiken van EJS.
+* Meeste filmpjes en tutorials van online 
+* Erg snel te begrijpen
+* EJS is sneller dan Handlebars.
+* De tags die worden gebruikt zijn <% %>, maar deze kun je aanpassen.
+
+Con’s:
+* Het kan lastig zijn om te lezen zeker aan het begin
+* Soms zie je stukken code zonder echte uitleg wat er precies gebeurd.
+
+
+Pug
+
+Pros’:
+* Pug heeft fijne functies, waardoor herbruikbare code kunt schrijven.
+* Het is makkelijk te leren.
+* Je kunt Pug templating makkelijk hergebruiken in Scala, PHP, Ruby, Python en Java.
+
+Cons :
+* Wanneer je HTML code van het internet naar je code wilt kopiëren moet je het eerst omzetten naar Pug.
+* Je moet redelijk precies zijn in het schrijven van de goede syntax.
+* Minder tutorials van online
+
+Handelbars
+
+Pros :
+* Handlebars is makkelijk te begrijpen.
+* Het is makkelijk te zien wanneer iets van Handlebars is en wanneer het een andere taal is door de {{ }}. Wat hier {{ }} tussen staat is namelijk altijd Handlebars.
+* Het is makkelijk om dingen van het internet naar je code te kopiëren en plakken.
+* Met een paar regels code kun je een nieuwe extension implementeren.
+
+Cons:
+* Met Handlebars kun je niet in de template reken. Terwijl dit wel met bijvoorbeeld EJS kan.
+* De documentatie is niet altijd goed te begrijpen.
+* Minder tutorials van online
+
+Conclusie
+Voor mij viel Pug eigenlijk al meteen af omdat je hiervoor een hele nieuwe taal moet leren en het niet tussen je HTML kan neerzetten. 
+Ik heb voor EJS gekozen omdat deze voor mij het meest toegankelijk was, ik kon erg veel tutorials vinden en hoefde mijn html erg weinig aan te passen. Het installeren van handlebars ging ook al wat moeilijker daarom was dit voor mij ook een grotere drempel.  
+
+
+
+## Database structure 
+
+Voor de database gaan we gebruik maken van Mongodb dit is een gratis database waarbij je gratis een geringe hoeveelheid aan data kan opslaan. Zelf heb ik een paar keer gewerkt met php my admin dus ik ben benieuwd hoeveel dit er op lijkt.  
+Als basis maak ik een cluster aan die users heet hier komen de gebruikers die registeren in. Deze kan ik op de volgende pagina terug halen om ze vervolgens te liken of disliken. De dislikes worden verwijdert uit de database zodat de gebruik deze niet nog een keer te zien krijgt. De gelikte worden opgeslagen in een andere cluster genaamd likes. Deze kan ik dan op de volgende pagina weer terug aan de gebruiker laten zien. 
+
+
+
+
+
+## Progressive enhancement
+
+Wat is progressive enhancement?
+
+Progressive enhancement zorgt ervoor de totaal ervaring van de gebruiker wordt verbetert, de gebruiker krijgt feedback of het wat simpeler gemaakt. Je moet het niet zien als het opbouwen van een auto waarbij je eerst alleen willen heb dan een stuur dan een chassis en dan de hele auto maar meer als het beginnen bij lopen dan een step dan een scooter en dan een motor. Aan het begin kom je er wel maar minder snel een makkelijk. Een progressive enhancement zou ook moeten werken als de javascript is uitgezet. Bij veel websites is hier geen rekening mee gehouden, als je javascript dan niet meer werkt valt je hele website uit elkaar. Hier moet absoluut rekening mee worden gehouden. 
+
+Waarom progressive enhancement toevoegen?
+Wanneer je progressive enhancement toevoegt aan je website word je website veel gebruikersvriendelijker, omdat iedereen de content van je website kan zien en je website is makkelijker of beter te gebruiken. 
+
+Inspiratie
+amazon.com - Kies een categorie
+tinder.com - Sign up en login
+Tinder - swipen
+Netflix  - Navbar
+Instagram - Navbar
+
+Wat gebeurt er server-side en wat client-side?
+Wanneer je als gebruiker gaat registeren, voer je alles clientside in, dan wordt er een verzoek naar de server gestuurd. De server controleert vervolgens of alles correct is ingevoerd en stuurt vervolgens een reactie naar de clientside, bijvoorbeeld of het wachtwoord  correct ingevoerd is of hij bijvoorbeeld niet minimaal 6 tekens heeft. Het antwoord aan de server kan ook goed zijn en dan is de gebruiker geregistreerd dit wordt dan meteen serverside opgeslagen. 
+
+Wat zijn apis en hoe verbeteren ze de ervaring van de gebruiker?
+Stel je een ober in een restaurant voor. Je zit aan tafel met een menukaart klaar om te bestellen en de keuken is de leverancier die jouw bestelling maakt.
+Je hebt een verbinding nodig om je bestelling door te geven aan de keuken en vervolgens het eten terug te ontvangen op je tafel. Dit kan niet de kok zijn, want die is aan het koken. Je hebt iets nodig om de klant die eten bestelt en de kok die het bereidt, met elkaar te verbinden. Hier komt de ober – of in dit geval de API – in beeld.
+De ober neemt je bestelling op, brengt die naar de keuken en vertelt de keuken wat ze moeten doen. Vervolgens brengt hij het antwoord, in dit geval het eten, terug naar jou. En als de API goed is ontworpen, zal je bestelling niet tegenvallen! Zelf
+
+Wat wil ik zelf doen aan progressive enhancement? 
+Zelf wil ik het registreren progressive enhancen. Dit ga ik doe doen te checken of de gebruiken wel een @ gebruikt in het email adres of het wachtwoord wel sterk genoeg is. Ik wil ook graag een knop die de login en registreren omwisselt. Als js wordt uit gezet komen ze gewoon onder elkaar te staan door middel van html en css. 
+
+
+
+## Javascript concepts
+Ik had voor mijn registeer eerst gebruik gemaakt van js om te het aantal tekens te controleren. Maar in de les begreep ik dat dit ook gewoon in html kon. Daarom heb ik dat verandert. https://www.w3schools.com/tags/att_input_pattern.asp
+Straks wil ik gebruik maken van een thirdparty api om de provincie van de gebruiker aan te geven. Hier ga ik volgende week meer onderzoek naar doen hoe ik dit moet regelen. Iedere api werkt natuurlijk anders dan de andere . 
+
+## Component 
+
+
+## Feedback 
+Ziet er goed uit hoor Michiel, aantal aandachtspuntjes:
+* Je manier van commit messages schrijven is niet zo beschrijvend, het is goed om jezelf aan te leren goede commit messages achter te laten (voor als je in een team gaat werken). Hier kun je hier meer over lezen.
+* Het .DS_Store bestand zit nog in je repo, zet deze even in je .gitignore en verwijder hem. Deze hoor je niet naar GitHub te pushen.
+* Misschien heb je ondertussen de error al opgelost, stuur me even een berichtje als je er zelf niet uit komt Lekker bezig, ga zo door!
+
+
+## Progress 
+Ik ben begonnen met het vormen van een concept, hier had ik veel verschillende ideeën over maar uiteindelijk ben ik voor de huisgenoot zoek app gegaan. 
+
+Ik heb onderzoek gedaan naar routes and serving 
