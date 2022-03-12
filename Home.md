@@ -12,7 +12,9 @@ Hier zijn mijn 5 Job Stories:
 * Wanneer ik niet precies weet wat ik zoek wil ik dat de app mij suggesties geeft zodat ik zodat het vinden van de juiste persoon(huis) makkelijker wordt. 
 * Wanneer ik weet met wat voor mensen ik samen wil wonen wil ik dat ik op dat soort mensen kan filteren in de app zodat ik niet onnoddig mensen te zien krijg die niet goed bij mij passen. 
 
-
+## License 
+We moesten vandaag gaan besluiten wat voor een license wij graag willen toepassen op onze concepten en code.Ik kies momenteel voor MIT omdat deze het meest toegankelijk is en ik mijn code graag wil delen met anderen. Als het een serieus conept wordt kies ik voor Proprietary. Omdat 
+als ik er echt wat mee wil gaan doen ik alleen het recht heb voor dit idee en het niet gestolen kan worden. Ik krijg namelijk erg positieve feedback van andere studenten. Proprietary. Of all types of software licenses, this is the most restrictive. The idea behind it is that all rights are reserved. It’s generally used for proprietary software where the work may not be modified or redistributed. https://www.synopsys.com/blogs/software-security/5-types-of-software-licenses-you-need-to-understand/
 
 
 
