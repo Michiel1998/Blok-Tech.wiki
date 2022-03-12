@@ -45,6 +45,13 @@ Commit example
 ## Interface:
 De interface van mijn applicatie moet erg toegankelijk zijn en makkelijk te bedienen. Onderaan de app zal een navigatie balk zitten waar de gebruiken makkelijk tussen de verschillende pagina’s kan navigeren. Deze knoppen worden ieder verduidelijkt met een icoontje . De app start bij een zero state met een leuke afbeelding en een volgende knop. Hierdoor heeft de app even de tijd om te laden en is de gebruiker niet naar een zwart scherm aan het kijken . Vervolgens kan de gebruiker registeren of een inloggen als hij/zij al een account heeft. De gebruiker verteld wat over zichzelf en kan vervolgens meteen beginnen met het swipen van nieuwe huisgenoten. Daarna kan de gebruiker zien wie hij/zij allemaal leuk vond en deze eventueel een berichtje sturen om een keer af te spreken. 
 
+## Hifi prototype
+Dit zijn de schermen die ik nu in XD heb gemaakt. Ik weet nog niet precies welke schermen ik wel of niet uit ga werken maar daar kom ik bij de les nog achter. Ik ga beginnen met een zero state van het start scherm en dan een log in scherm. Daarna komt een profiel scherm.
+
+Screenshot 2022-02-26 at 12 29 27 pe matching app Screenshot 2022-02-26 at 12 29 50
+<img width="749" alt="Screenshot 2022-02-26 at 12 30 12" src="https://user-images.githubusercontent.com/47413780/155841503-e327b7f6-2d3c-4868-819d-900e40d3b7a1.png"
+
+Screenshot 2022-02-26 at 15 37 28 > Screenshot 2022-02-26 at 15 43 03
 
 
 
