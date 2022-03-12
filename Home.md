@@ -161,26 +161,26 @@ https://www.sumologic.com/glossary/software-deployment/
 
 ## Serve
 Bij deze oefening heb ik geprobeerd verschillende routes te creeren door middel van een static routes. Dit ging vrij goed alles krijg ik static files nog niet helemaal voor elkaar dit ga ik vragen in de volgende les. Dit zijn de verschillende soorten routing die ik gevonden heb. 
-// GET method route
+* // GET method route
 app.get('/', (req, res) => {
   res.send('GET request to the homepage')
 })
 
-// POST method route
+* // POST method route
 app.post('/', (req, res) => {
   res.send('POST request to the homepage')
 })
 
-app.all('/secret', (req, res, next) => {
+* app.all('/secret', (req, res, next) => {
   console.log('Accessing the secret section ...')
   next() // pass control to the next handler
 })
 
-app.get('/', (req, res) => {
+* app.get('/', (req, res) => {
   res.send('root')
 })
 
-app.use(express.static('public'))
+* app.use(express.static('public'))
 
 https://expressjs.com/en/starter/basic-routing.html
 
@@ -258,11 +258,11 @@ Waarom progressive enhancement toevoegen?
 Wanneer je progressive enhancement toevoegt aan je website word je website veel gebruikersvriendelijker, omdat iedereen de content van je website kan zien en je website is makkelijker of beter te gebruiken. 
 
 Inspiratie
-amazon.com - Kies een categorie
-tinder.com - Sign up en login
-Tinder - swipen
-Netflix  - Navbar
-Instagram - Navbar
+* amazon.com - Kies een categorie
+* tinder.com - Sign up en login
+* Tinder - swipen
+* Netflix  - Navbar
+* Instagram - Navbar
 
 Wat gebeurt er server-side en wat client-side?
 Wanneer je als gebruiker gaat registeren, voer je alles clientside in, dan wordt er een verzoek naar de server gestuurd. De server controleert vervolgens of alles correct is ingevoerd en stuurt vervolgens een reactie naar de clientside, bijvoorbeeld of het wachtwoord  correct ingevoerd is of hij bijvoorbeeld niet minimaal 6 tekens heeft. Het antwoord aan de server kan ook goed zijn en dan is de gebruiker geregistreerd dit wordt dan meteen serverside opgeslagen. 
