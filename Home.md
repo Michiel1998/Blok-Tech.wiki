@@ -33,7 +33,13 @@ Functies die aanwezig moeten zijn:
 * gelikte profiels bekijken 
 * match pagina 
 
+## Community files
+Dit zou ik zelf ook kunnen gebruiken bij een groot project
 
+Readme
+license
+change log
+Commit example
 
 
 ## Interface:
