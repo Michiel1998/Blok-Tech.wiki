@@ -316,5 +316,3 @@ Met wat oefening met routing kreeg ik het 1 en ander voor elkaar. Alleen static 
 We zijn voor Backend bezig geweest met het opslaan van data en terug geven aan de gebruiker. Zonder database nog. Dit was vooral om te oefenen en dit was al knap lastig. Hierna is de volgende stap dit te doen met een database. Het heeft me best wat tijd gekost maar het is gelukt om de gebruiker een form in te laten vullen en dit op te slaan in de database. Nu is mijn volgende oefening tinder swipe cards te maken zodat de gebruiker profielen kan liken en disliken. Dit is nog erg lastig en krijg ik nog niet voor elkaar. Ik hoop dat ik hier morgen verder mee kom. 
 
 Met mijn progressive enhancement ga ik volgende week verder omdat backend en frontend eerder ingeleverd moeten worden. Voor mijn Progressive enhancement ga ik mijn registreer formulier verbeteren voor de gebruiker. Ik denk dat ik gebruik ga maken van een locatie api waarbij de gebruiker zijn/haar provincie in Nederland in kan vullen. 
-
-Ik heb onderzoek gedaan naar routes and serving 
