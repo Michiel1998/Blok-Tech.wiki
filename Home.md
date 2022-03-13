@@ -68,6 +68,9 @@ Version control neemt alle verandering die aan de bestand gebeuren om zodat je l
 Voordelen van version control
 Version control helpt bij het samenwerken van verschillende repos als je in een team werkt. Hij slaat de verschillende bestanden apart van elkaar op . Version control kan ook nog terug naar de vorige commit . 
 ￼
+<img width="1301" alt="Repository" src="https://user-images.githubusercontent.com/47413780/158054360-32b69d6d-c933-4aab-a293-3368a041f5f1.png">
+
+
 https://www.atlassian.com/git/tutorials/what-is-version-control
 
 
