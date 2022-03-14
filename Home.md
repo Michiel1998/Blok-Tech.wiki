@@ -311,6 +311,7 @@ Ik had voor mijn registeer eerst gebruik gemaakt van js om te het aantal tekens 
 Straks wil ik gebruik maken van een thirdparty api om de provincie van de gebruiker aan te geven. Hier ga ik volgende week meer onderzoek naar doen hoe ik dit moet regelen. Iedere api werkt natuurlijk anders dan de andere . 
 
 ## Component 
+Wat wil ik zelf doen aan progressive enhancement? Zelf wil ik het registreren progressive enhancen. Dit ga ik doe doen te checken of de gebruiken wel een @ gebruikt in het email adres of het wachtwoord wel sterk genoeg is. Ik wil ook graag een knop die de login en registreren omwisselt. Als js wordt uit gezet komen ze gewoon onder elkaar te staan door middel van html en css.
 
 
 ## Feedback 
