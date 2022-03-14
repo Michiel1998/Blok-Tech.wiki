@@ -302,7 +302,7 @@ Web API's
 Een web API is een stuk data wat online te "fetchen" is, oftewel door je programma uit te lezen. Sommige API's staan publiek, die kan iedereen gebruiken en sommige zijn beveiligd, waardoor je eerst door een authorisatie proces moet voordat je bij de data komt. Bijna alle bestaande apps gebruiken API's om hun data te laden.
 
 Wat wil ik zelf doen aan progressive enhancement? 
-Zelf wil ik het registreren progressive enhancen. Dit ga ik doe doen te checken of de gebruiken wel een @ gebruikt in het email adres of het wachtwoord wel sterk genoeg is. Ik wil ook graag een knop die de login en registreren omwisselt. Als js wordt uit gezet komen ze gewoon onder elkaar te staan door middel van html en css. 
+Zelf wil ik het registreren progressive enhancen. Dit ga ik doe doen te checken of de gebruiken wel een @ gebruikt in het email adres of het wachtwoord wel sterk genoeg is. Ik wil ook graag een knop die de login en registreren omwisselt. Als js wordt uit gezet komen ze gewoon onder elkaar te staan door middel van html en css. Tevens wil ik gebruik maken van bvrypt dit is een package die het wachtwoord van de gebruiker encrypt en veilig opslaat. https://www.npmjs.com/package/bcrypt
 
 
 
