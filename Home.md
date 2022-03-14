@@ -34,11 +34,21 @@ als ik er echt wat mee wil gaan doen ik alleen het recht heb voor dit idee en he
 
 ## Requirements: 
 Ik weet niet of al deze functies ook goed te maken zijn in de tijd die wij hebben maar het zou leuk zijn als een deel er in ieder geval van kan lukken. 
-Functies die aanwezig moeten zijn:
+
+
+Must have:
+* Registreren
+* Geregistreerde gegevens aan gebruiker laten zien
+* gebruiker verwijderen
+
+
+Should have 
 * Aanmaken van profiel persoon
 * Aanmaken van profiel huis
 * Liken of disliken persoon
 * Liken of disliken huis 
+
+Could have 
 * filteren op soorten personen
 * filteren op soorten huizen 
 * chat om in contact te komen met elkaar 
