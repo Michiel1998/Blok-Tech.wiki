@@ -1,3 +1,10 @@
+
+![roomate-header](https://user-images.githubusercontent.com/47413780/158145453-3205ee32-729c-4a4e-93c7-94f7bf49413a.png)
+
+
+
+
+
 ## Ideas en concept: 
 Om er achter te komen wat voor een matching website ik wil gaan maken heb ik gebruik gemaakt van een woordweb. Daarbij heb ik geprobeerd zo veel mogelijk verschillende soorten manieren te bedenken van het koppelen van mensen. Tevens heb ik geprobeert andere manieren van samen brengen te bedenken. Zoals bij mens en dier of bij ouderen en dergelijken. In eerste instantie kwam ik met het idee om mensen te koppelen op basis van een vragenlijst. Echter vond ik dit na de les te simpel en wilde ik graag iets anders bedenken. Ik kwam op dit idee na brainstorm sessies en het maken van woordwebben. Ik heb gekeken waar mijn interesses lagen en waar mensen op gematched zouden kunnen worden. Toen ik thuis kwam bij mijn vrienden ging het over het zoeken van een nieuwe huisgenoot en dat dat zo lastig is. Daarom heb ik bedacht om een huis genoot zoek app te maken. In Amsterdam/Leiden/Delft wonen er erg veel studenten en zijn studenten vaak op zoek naar een huis genoot of een huis. Het is dan erg belangrijk dat je goed bij elkaar past. Daarom wil ik een app maken waarin mensen een profiel kunnen maken en opzoek kunnen gaan naar een huis met huisgenoten en mensen kunnen een profiel maken van hun hun huis en daarmee anderen kunnen vinden. 
 
