@@ -23,4 +23,4 @@
 ## Meta 
 * [Feedback](https://github.com/Michiel1998/Blok-Tech/wiki#feedback)
 * [Progress](https://github.com/Michiel1998/Blok-Tech/wiki#progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Resources](https://github.com/Michiel1998/Blok-Tech/wiki#resources)
