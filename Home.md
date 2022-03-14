@@ -337,3 +337,131 @@ Met wat oefening met routing kreeg ik het 1 en ander voor elkaar. Alleen static 
 We zijn voor Backend bezig geweest met het opslaan van data en terug geven aan de gebruiker. Zonder database nog. Dit was vooral om te oefenen en dit was al knap lastig. Hierna is de volgende stap dit te doen met een database. Het heeft me best wat tijd gekost maar het is gelukt om de gebruiker een form in te laten vullen en dit op te slaan in de database. Nu is mijn volgende oefening tinder swipe cards te maken zodat de gebruiker profielen kan liken en disliken. Dit is nog erg lastig en krijg ik nog niet voor elkaar. Ik hoop dat ik hier morgen verder mee kom. 
 
 Met mijn progressive enhancement ga ik volgende week verder omdat backend en frontend eerder ingeleverd moeten worden. Voor mijn Progressive enhancement ga ik mijn registreer formulier verbeteren voor de gebruiker. Ik denk dat ik gebruik ga maken van een locatie api waarbij de gebruiker zijn/haar provincie in Nederland in kan vullen. 
+
+
+## Resources 
+* bcrypt - npm
+www.npmjs.com
+* JSON Generator for Mock API Data
+blog.stoplight.io
+
+* javascript - Use destructuring to assign value to object property - Stack Overflow
+stackoverflow.com
+
+* javascript - How do I remove documents using Node.js Mongoose? - Stack Overflow
+stackoverflow.com
+
+* NinaPajonk/BlokTech2021: Application that help users find or add a puppy.
+github.com
+
+* MelvinIdema/blok-tech: Personal Repository for the AUAS Technical Course
+github.com
+
+* blok-tech-2022/models at main · sasjakoning/blok-tech-2022
+github.com
+
+* javascript - Mongoose: Get full list of users - Stack Overflow
+stackoverflow.com
+
+
+* Mongoose v6.2.6: API docs
+mongoosejs.com
+
+* Mongoose v6.2.6: Queries
+mongoosejs.com
+
+* Creating the User Model - Thinkster
+thinkster.io
+
+
+* How to use promises - Learn web development | MDN
+developer.mozilla.org
+
+
+* javascript - Syntax for an async arrow function - Stack Overflow
+stackoverflow.com
+
+
+* MongoDB in NodeJS - Inserting Data (2020) [Episode #3] - YouTube
+www.youtube.com
+
+* Mongoose Subdocs and Population - YouTube
+www.youtube.com
+
+* MongoDB Schema Design Best Practices - YouTube
+www.youtube.com
+
+* Modern databases & their differences - DEV Community
+dev.to
+
+* Find By ID in Mongoose - Mastering JS
+masteringjs.io
+
+* Mongoose v6.2.6: Mongoose Tutorials: Faster Mongoose Queries With Lean
+mongoosejs.com
+
+
+* node.js - Difference between MongoDB and Mongoose - Stack Overflow
+stackoverflow.com
+
+* mongodb.Collection.deleteOne JavaScript and Node.js code examples | Tabnine
+www.tabnine.com
+
+* MongoDB - db.collection.deleteone() - GeeksforGeeks
+www.geeksforgeeks.org
+
+
+* Node.js Express EJS Layouts and Partials Tutorial - YouTube
+www.youtube.com
+
+* db.collection.save() — MongoDB Manual
+docs.mongodb.com
+
+* Chicken teriyaki (30 cm) | Uber Eats
+www.ubereats.com
+
+
+* Find a value in an array of objects in Javascript - Stack Overflow
+stackoverflow.com
+
+
+* How to find if an array contains a specific string in JavaScript/jQuery? - Stack Overflow
+stackoverflow.com
+
+* Array.prototype.find() - JavaScript | MDN
+developer.mozilla.org
+
+* Destructuring assignment - JavaScript | MDN
+developer.mozilla.org
+
+* Fetch Individual User Data From MongoDB: Node.js
+technotip.com
+
+
+* javascript - How to perform the query to display the user information after authentication - Stack Overflow
+stackoverflow.com
+
+* How to Upload Image Using Multer in Node.js? | by Rugved Bongale | The Startup | Medium
+medium.com
+
+
+* body-parser - npm
+www.npmjs.com
+
+
+
+* Express/EJS Help - General - The freeCodeCamp Forum
+forum.freecodecamp.org
+
+* NodeJs Express EJS Layouts and Partials - Raddy
+raddy.dev
+
+
+* Node.js Express EJS Layouts and Partials Tutorial - YouTube
+www.youtube.com
+
+* Back to Basics: Creating a clickable card interface in plain HTML, CSS and JavaScript | Christian Heilmann
+christianheilmann.com
+
+* [MONGOSH-722] TypeError: Cannot read property 'startsWith' of undefined - MongoDB Jira
+jira.mongodb.org
