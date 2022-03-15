@@ -23,6 +23,10 @@ Hier zijn mijn 5 Job Stories:
 * Wanneer ik nieuw huis zoek om in te wonen wil ik weten hoe het huis er uit ziet en wat voor een mensen er wonen zodat ik een goed beeld krijg van de situatie en kan beslissen of ik hier een aanvraag wil doen.
 * Wanneer ik niet precies weet wat ik zoek wil ik dat de app mij suggesties geeft zodat ik zodat het vinden van de juiste persoon(huis) makkelijker wordt. 
 * Wanneer ik weet met wat voor mensen ik samen wil wonen wil ik dat ik op dat soort mensen kan filteren in de app zodat ik niet onnoddig mensen te zien krijg die niet goed bij mij passen. 
+* Wanneer ik op zoek ga naar een nieuwe huisgenoot wil ik dat ik makkelijk een account aan kan maken zodat ik snel kan zoeken naar een nieuwe huisgenoot. 
+
+Gekozen jobstory:
+* Wanneer ik op zoek ga naar een nieuwe huisgenoot wil ik dat ik makkelijk een account aan kan maken zodat ik snel kan zoeken naar een nieuwe huisgenoot.
 
 https://jtbd.info/5-tips-for-writing-a-job-story-7c9092911fc9
 
