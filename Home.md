@@ -338,6 +338,8 @@ We zijn voor Backend bezig geweest met het opslaan van data en terug geven aan d
 
 Met mijn progressive enhancement ga ik volgende week verder omdat backend en frontend eerder ingeleverd moeten worden. Voor mijn Progressive enhancement ga ik mijn registreer formulier verbeteren voor de gebruiker. Ik denk dat ik gebruik ga maken van een locatie api waarbij de gebruiker zijn/haar provincie in Nederland in kan vullen. 
 
+Na mijn hele weekend hebben besteed aan het maken van een dislike en like functie kwam ik er in de les achter dat mijn registreer functie al genoeg was. Daarom ben ik mij daar meer op gaan focusses omdat ik de like en dislike functie niet helemaal werkend kreeg. Hier heb ik de laatste 2 dagen nog extra aangewerkt. De gebruiker kan nu registeren zijn eigen gegevens nog een keer bekijken en vervolgens zijn account weer verwijderen. 
+
 
 ## Resources 
 * bcrypt - npm
