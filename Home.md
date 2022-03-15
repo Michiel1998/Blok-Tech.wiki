@@ -208,6 +208,15 @@ app.post('/', (req, res) => {
 
 https://expressjs.com/en/starter/basic-routing.html
 
+## Express
+De eerste regel van onze code gebruikt de functie 'require' om de express-module op te nemen. Dit is hoe we een pakket dat vanuit npm is geïnstalleerd, opnemen en gebruiken in elk JavaScript-bestand in ons project. Voordat we Express gaan gebruiken, moeten we er een instantie van definiëren die het verzoek en de reactie van de server naar de client afhandelt. In ons geval is dit de variabele app.
+
+app.get() is een functie die de server vertelt wat te doen wanneer een get-verzoek op de gegeven route wordt aangeroepen. Het heeft een callback-functie (req, res) die naar het inkomende request req-object luistert en dienovereenkomstig reageert met behulp van het res-responsobject.
+
+Het req-object vertegenwoordigt de HTTP-aanvraag en heeft eigenschappen voor de aanvraagquerytekenreeks, parameters, hoofdtekst en HTTP-headers. Het res-object vertegenwoordigt het HTTP-antwoord dat een Express-app verzendt wanneer het een HTTP-verzoek ontvangt. In ons geval sturen we een Hello World wanneer er een verzoek wordt gedaan aan de route /.
+
+https://www.freecodecamp.org/news/express-explained-with-examples-installation-routing-middleware-and-more/#:~:text=The%20req%20object%20represents%20the,it%20gets%20an%20HTTP%20request.
+
 ## Templating Engine 
 Ik weet zelf nog niks af van templating engines en daarom ga ik naar drie verschillende engine kijken om erachter te komen waar ik mee ga werken. 
 
