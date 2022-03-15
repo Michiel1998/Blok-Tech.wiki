@@ -152,6 +152,14 @@ https://www.techrepublic.com/article/16-terminal-commands-every-user-should-know
 - Maakt je code makkelijker te onderhouden 
 - Zorgt op den duur dat je sneller werkt
 
+## Git  
+
+Git is een fast, scalable, distributed revision control system. 
+
+Met Git heb je toegang tot een 'branches' functionaliteit waarin je kunt branchen van je codebase om features te maken, bugs op te lossen of experimenten te doen. De master of main branch wordt vaak gebruikt als de source of truth waarin de code perfect is.
+
+Mergen
+Deze branches kun je vervolgens weer samenvoegen door de git merge command. Je hebt 3 verschillende soorten merges:
 
 ### Standaarden: 
 - Schrijft je coder zover het kan zo kort mogelijk 
